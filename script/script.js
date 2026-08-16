@@ -294,7 +294,7 @@ const skillData = {
 
     html: {
         name: "HTML5",
-        icon: "/assets/html5.png",
+        icon: "assets/html5.png",
         percentage: 95,
 
         projects: "20+",
@@ -306,7 +306,7 @@ const skillData = {
 
     css: {
         name: "CSS3",
-        icon: "/assets/css3.png",
+        icon: "assets/css3.png",
         percentage: 90,
 
         projects: "20+",
@@ -318,7 +318,7 @@ const skillData = {
 
     javascript: {
         name: "JavaScript",
-        icon: "/assets/javascript.png",
+        icon: "assets/javascript.png",
         percentage: 80,
 
         projects: "15+",
@@ -330,7 +330,7 @@ const skillData = {
 
     jquery: {
         name: "jQuery",
-        icon: "/assets/jquery.png",
+        icon: "assets/jquery.png",
         percentage: 50,
 
         projects: "10+",
@@ -342,7 +342,7 @@ const skillData = {
 
     figma: {
         name: "Figma",
-        icon: "/assets/figma.png",
+        icon: "assets/figma.png",
         percentage: 80,
 
         projects: "15+",
@@ -354,7 +354,7 @@ const skillData = {
 
     photoshop: {
         name: "Photoshop",
-        icon: "/assets/photoshop.png",
+        icon: "assets/photoshop.png",
         percentage: 95,
 
         projects: "30+",
@@ -366,7 +366,7 @@ const skillData = {
 
     illustrator: {
         name: "Illustrator",
-        icon: "/assets/illustrator.png",
+        icon: "assets/illustrator.png",
         percentage: 85,
 
         projects: "20+",
@@ -378,7 +378,7 @@ const skillData = {
 
     coreldraw: {
         name: "CorelDRAW",
-        icon: "/assets/corel.png",
+        icon: "assets/corel.png",
         percentage: 95,
 
         projects: "25+",
@@ -390,7 +390,7 @@ const skillData = {
 
     premiere: {
         name: "Premiere Pro",
-        icon: "/assets/premierpro.png",
+        icon: "assets/premierpro.png",
         percentage: 75,
 
         projects: "10+",
@@ -402,7 +402,7 @@ const skillData = {
 
     aftereffects: {
         name: "After Effects",
-        icon: "/assets/aftereffects.png",
+        icon: "assets/aftereffects.png",
         percentage: 80,
 
         projects: "8+",
@@ -413,7 +413,7 @@ const skillData = {
     },
     canva: {
         name: "Canva",
-        icon: "/assets/canva.png",
+        icon: "assets/canva.png",
         percentage: 95,
 
         projects: "8+",
