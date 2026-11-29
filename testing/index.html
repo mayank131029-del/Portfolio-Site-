@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -109,4 +110,117 @@
 
 <script src="script.js"></script>
 </body>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Skills Galaxy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="skills-galaxy-section" id="skills">
+    <!-- Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="container">
+        <!-- Section Header -->
+        <div class="section-header fade-in">
+            <span class="badge">MY SKILLS</span>
+            <h2 class="heading">Creative Stack</h2>
+            <p class="subtitle">The technologies and creative tools I use to transform ideas into engaging, functional, and visually appealing digital experiences.</p>
+        </div>
+
+        <!-- Main Galaxy Layout -->
+        <div class="galaxy-layout">
+            
+            <!-- Left: Galaxy -->
+            <div class="galaxy-left" id="galaxy-container">
+                <!-- Center Hub -->
+                <div class="galaxy-center">
+                    <div class="center-glow"></div>
+                    <div class="center-content">
+                        <h3>Creative Stack</h3>
+                        <p>Code &bull; Design &bull; Edit &bull; Create</p>
+                    </div>
+                </div>
+
+                <!-- Orbit Rings & Planets (Populated by JS) -->
+                <div id="orbits-container"></div>
+            </div>
+
+            <!-- Right: Info Panel -->
+            <div class="galaxy-right fade-in">
+                <div class="info-panel glass-card" id="info-panel">
+                    <div class="panel-header">
+                        <div class="panel-icon" id="panel-icon"></div>
+                        <h3 id="panel-title">Select a Skill</h3>
+                    </div>
+                    
+                    <div class="panel-stats">
+                        <div class="stat-box">
+                            <span class="stat-label">Level</span>
+                            <span class="stat-value" id="panel-level">-</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Experience</span>
+                            <span class="stat-value" id="panel-exp">-</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Projects</span>
+                            <span class="stat-value" id="panel-projects">-</span>
+                        </div>
+                    </div>
+
+                    <div class="panel-body">
+                        <h4 class="desc-label">Description</h4>
+                        <p id="panel-desc">Hover or tap on any planet in the galaxy to view detailed information about my proficiency, experience, and core capabilities with that technology.</p>
+                        
+                        <h4 class="desc-label">Core Skills</h4>
+                        <ul class="core-skills-list" id="panel-core-skills">
+                            <!-- Populated dynamically -->
+                            <li>Interactive Learning</li>
+                            <li>Visual Hierarchy</li>
+                            <li>System Architecture</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Feature Cards -->
+        <div class="feature-cards">
+            <div class="feature-card glass-card fade-up" style="animation-delay: 0.1s;">
+                <div class="card-icon">⚡</div>
+                <h4>Frontend Development</h4>
+                <p>Modern, responsive, and interactive websites.</p>
+            </div>
+            <div class="feature-card glass-card fade-up" style="animation-delay: 0.2s;">
+                <div class="card-icon">🎨</div>
+                <h4>Graphic Design</h4>
+                <p>Creative branding and visual communication.</p>
+            </div>
+            <div class="feature-card glass-card fade-up" style="animation-delay: 0.3s;">
+                <div class="card-icon">🎬</div>
+                <h4>Video Editing</h4>
+                <p>Engaging edits and motion graphics.</p>
+            </div>
+            <div class="feature-card glass-card fade-up" style="animation-delay: 0.4s;">
+                <div class="card-icon">🚀</div>
+                <h4>Continuous Learning</h4>
+                <p>Always exploring new technologies and improving skills.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+>>>>>>> d0ba382600636c499fcc473c8c9d83df4ee17f22
 </html>
