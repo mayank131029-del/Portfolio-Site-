@@ -19,11 +19,28 @@
     display: block;
 }
 
+.about-hero {
+    height: 40VH;
+    padding: var(--space-9) 15%;
+    background-color: var(--clr-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.about-hero h2 {
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-2xl);
+    font-family: var(--font-heading);
+    color: var(--clr-text);
+}
+
 .work-page {
     position: relative;
     overflow: clip;
     color: var(--clr-text);
-    background: var(--clr-bg);
+    background: var(--clr-bg-secondary);
     font-family: var(--font-body);
 }
 
@@ -43,10 +60,8 @@
 }
 
 .work-container {
-    width: min(
-        calc(100% - var(--container-padding) * 2),
-        var(--container-width)
-    );
+    width: min(calc(100% - var(--container-padding) * 2),
+            var(--container-width));
     margin-inline: auto;
 }
 
@@ -63,7 +78,7 @@
    SHARED BACKGROUND EFFECTS
 ========================================= */
 
-.work-page ~ .particles,
+.work-page~.particles,
 body:has(.work-page) .particles {
     position: fixed;
     inset: 0;
@@ -79,7 +94,7 @@ body:has(.work-page) .cursor {
     isolation: isolate;
 }
 
-.work-page > section {
+.work-page>section {
     position: relative;
     z-index: 1;
 }
@@ -98,11 +113,9 @@ body:has(.work-page) .cursor {
     overflow: hidden;
     border-bottom: 1px solid var(--clr-border);
     background:
-        radial-gradient(
-            ellipse at 80% 30%,
+        radial-gradient(ellipse at 80% 30%,
             rgba(34, 197, 94, 0.10),
-            transparent 45%
-        ),
+            transparent 45%),
         var(--clr-bg);
 }
 
@@ -160,7 +173,7 @@ body:has(.work-page) .cursor {
     color: var(--clr-primary);
 }
 
-.work-hero-content > p {
+.work-hero-content>p {
     max-width: 650px;
     margin-block: var(--space-5) var(--space-6);
     color: var(--clr-text-light);
@@ -260,8 +273,8 @@ body:has(.work-page) .cursor {
     letter-spacing: -0.04em;
 }
 
-.work-section-heading > p,
-.work-cta-content > p {
+.work-section-heading>p,
+.work-cta-content>p {
     margin: var(--space-4) 0 0;
     color: var(--clr-text-muted);
     font-size: var(--fs-base);
@@ -454,7 +467,7 @@ body:has(.work-page) .cursor {
     line-height: 1.4;
 }
 
-.work-card-content > p {
+.work-card-content>p {
     margin-block: var(--space-3) var(--space-4);
     color: var(--clr-text-muted);
     font-size: var(--fs-sm);
@@ -505,7 +518,7 @@ body:has(.work-page) .cursor {
 
 .work-process {
     border-top: 1px solid var(--clr-border);
-    background: var(--clr-bg-secondary);
+    background: var(--clr-bg);
 }
 
 .work-process-grid {
@@ -570,7 +583,7 @@ body:has(.work-page) .cursor {
    CTA
 ========================================= */
 
-.CTA-container{
+.CTA-container {
     display: flex;
     flex-direction: column;
 }
@@ -612,7 +625,7 @@ body:has(.work-page) .cursor {
         font-size: clamp(var(--fs-3xl), 12vw, var(--fs-5xl));
     }
 
-    .work-hero-content > p {
+    .work-hero-content>p {
         font-size: var(--fs-base);
     }
 
@@ -656,6 +669,7 @@ body:has(.work-page) .cursor {
 
 /* Respect reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
+
     .work-page *,
     .work-page *::before,
     .work-page *::after {
