@@ -624,6 +624,18 @@ a {
     transition: var(--transition);
 }
 
+
+
+.graphic-card{
+    background-image: url("../assets/gd\ card.png");
+}
+.video-card{
+    background-image: url("../assets/ve\ card.png");
+}
+.web-card{
+    background-image: url("../assets/wd\ card.png");
+}
+
 .project-card a {
     overflow: hidden;
     display: flex;
@@ -635,7 +647,6 @@ a {
     border-radius: var(--radius-lg);
     width: 100%;
     height: 100%;
-    background-image: url("../assets/image\ 104.png");
     transition: var(--transition);
 }
 

@@ -16,7 +16,6 @@ function changeProfession() {
             p = 0
         }
         profession.classList.add("change")
-        document.title = p
         changeProfession()
     }, 2000);
 }
@@ -230,7 +229,6 @@ function timelineanimate() {
                 card.classList.remove("timelinecard-active")
                 card.classList.remove("timelinecard-active-right")
             }
-            document.title = `${fill.getBoundingClientRect().bottom}, ${Math.round(card.getBoundingClientRect().top)}`
         })
         // console.log(timelinecard[0].offsetTop)
     });
@@ -328,15 +326,15 @@ const skillData = {
 
     },
 
-    jquery: {
-        name: "jQuery",
-        icon: "assets/jquery.png",
+    wordpress: {
+        name: "Wordpress",
+        icon: "assets/wordpress.png",
         percentage: 50,
 
-        projects: "10+",
+        projects: "18+",
         experience: "2+",
         description:
-            "Using jQuery to simplify DOM manipulation, animations, events and interactive website functionality.",
+            "Building responsive websites using WordPress and Elementor.",
 
     },
 
@@ -345,7 +343,7 @@ const skillData = {
         icon: "assets/figma.png",
         percentage: 80,
 
-        projects: "15+",
+        projects: "10+",
         experience: "2+",
         description:
             "Designing interfaces, wireframes and prototypes with a focus on usability and visual consistency.",
@@ -357,8 +355,8 @@ const skillData = {
         icon: "assets/photoshop.png",
         percentage: 95,
 
-        projects: "30+",
-        experience: "4+",
+        projects: "100+",
+        experience: "3+",
         description:
             "Creating digital artwork, promotional graphics, image compositions and visual content.",
 
@@ -369,7 +367,7 @@ const skillData = {
         icon: "assets/illustrator.png",
         percentage: 85,
 
-        projects: "20+",
+        projects: "15+",
         experience: "2+",
         description:
             "Creating vector graphics, logos, illustrations and scalable visual identities.",
@@ -381,7 +379,7 @@ const skillData = {
         icon: "assets/corel.png",
         percentage: 95,
 
-        projects: "25+",
+        projects: "100+",
         experience: "4+",
         description:
             "Working with vector graphics, layouts, branding materials and print-focused designs.",
@@ -416,10 +414,21 @@ const skillData = {
         icon: "assets/canva.png",
         percentage: 95,
 
-        projects: "8+",
+        projects: "50+",
         experience: "1+",
         description:
             "Creating social media graphics, presentations, and visual content.",
+
+    },
+    nodejs: {
+        name: "Node js",
+        icon: "assets/node.png",
+        percentage: 60,
+
+        projects: "3+",
+        experience: ".5",
+        description:
+            "Developing backend applications, APIs, and server-side functionality.",
 
     }
 
@@ -608,3 +617,190 @@ if (galaxy) {
 
 }
 
+/* =========================================
+   WORK PAGE JAVASCRIPT
+========================================= */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    /* =====================================
+       PROJECT CATEGORY FILTERS
+    ===================================== */
+
+    const filterButtons = document.querySelectorAll(".work-filter");
+    const projectCards = document.querySelectorAll(".work-card");
+    const emptyMessage = document.getElementById("workEmpty");
+
+    function filterProjects(category) {
+
+        let visibleProjects = 0;
+
+        projectCards.forEach((card) => {
+
+            const categories = card.dataset.category
+                .split(" ")
+                .map((item) => item.trim());
+
+            const shouldShow =
+                category === "all" ||
+                categories.includes(category);
+
+            card.hidden = !shouldShow;
+
+            if (shouldShow) {
+                visibleProjects++;
+            }
+
+        });
+
+        // Show a message if a category has no projects.
+        if (emptyMessage) {
+            emptyMessage.hidden = visibleProjects !== 0;
+        }
+
+    }
+
+    filterButtons.forEach((button) => {
+
+        button.addEventListener("click", () => {
+
+            const selectedCategory = button.dataset.filter;
+
+            // Update active button and accessibility state.
+            filterButtons.forEach((filterButton) => {
+
+                const isActive = filterButton === button;
+
+                filterButton.classList.toggle("active", isActive);
+                filterButton.setAttribute(
+                    "aria-pressed",
+                    String(isActive)
+                );
+
+            });
+
+            // Filter the cards.
+            filterProjects(selectedCategory);
+
+        });
+
+    });
+
+
+    /* =====================================
+       SMOOTH SCROLL TO PROJECTS
+    ===================================== */
+
+    const exploreButton = document.querySelector(
+        '.work-hero a[href="#projects"]'
+    );
+
+    const projectsSection = document.getElementById("projects");
+
+    if (exploreButton && projectsSection) {
+
+        exploreButton.addEventListener("click", (event) => {
+
+            // Let native anchor navigation work when Lenis isn't available.
+            if (typeof Lenis === "undefined") {
+                return;
+            }
+
+            event.preventDefault();
+
+            if (window.workLenis) {
+
+                window.workLenis.scrollTo(projectsSection, {
+                    offset: 0
+                });
+
+            } else {
+
+                projectsSection.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            }
+
+        });
+
+    }
+
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const form = document.getElementById("contact-form");
+        const status = document.getElementById("form-status");
+
+        if (!form || !status) return;
+
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            if (!form.reportValidity()) return;
+
+            const formData = new FormData(form);
+
+            const name = formData.get("name").trim();
+            const email = formData.get("email").trim();
+            const service = formData.get("service");
+            const budget = formData.get("budget") || "Not specified";
+            const message = formData.get("message").trim();
+
+            // Replace with your actual email address.
+            const recipient = "mayankgraphix@gmail.com";
+
+            const subject = `Portfolio Inquiry - ${service}`;
+
+            const body = [
+                `Name: ${name}`,
+                `Email: ${email}`,
+                `Service: ${service}`,
+                `Budget: ${budget}`,
+                "",
+                "Project Details:",
+                message
+            ].join("\n");
+
+            const mailtoURL =
+                `mailto:${recipient}` +
+                `?subject=${encodeURIComponent(subject)}` +
+                `&body=${encodeURIComponent(body)}`;
+
+            status.className = "form-status is-visible is-success";
+            status.textContent =
+                "Your email application will open with your message prepared.";
+
+            window.location.href = mailtoURL;
+        });
+    });
+
+
+
+    const params = new URLSearchParams(window.location.search);
+    const category = params.get("category");
+
+    if (category) {
+        const filterButton = document.querySelector(
+            `[data-filter="${category}"]`
+        );
+
+        if (filterButton) {
+            filterButton.click();
+        }
+    }
+    /* =====================================
+       LENIS SMOOTH SCROLL
+    ===================================== */
+
+    if (typeof Lenis !== "undefined" && !window.workLenis) {
+
+        window.workLenis = new Lenis({
+            autoRaf: true,
+            anchors: true,
+            allowNestedScroll: true
+        });
+
+    }
+
+});

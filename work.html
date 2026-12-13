@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Work</title>
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/work.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
         integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -22,26 +23,862 @@
 <header></header>
 
 <body>
-i am work
+
+    <!-- Shared background effects -->
+    <div class="particles" id="particles"></div>
+    <div class="cursor" id="cursor"></div>
+
+    <main class="work-page">
+
+        <!-- Hero -->
+        <section class="work-hero">
+            <div class="work-hero-glow"></div>
+
+            <div class="work-container work-hero-content">
+                <span class="work-eyebrow">
+                    <span class="work-eyebrow-dot"></span>
+                    MY PORTFOLIO
+                </span>
+
+                <h1>
+                    Selected <span>Work.</span>
+                </h1>
+
+                <p>
+                    A collection of ideas brought to life through code,
+                    design, and motion. Explore the projects, experiments,
+                    and visual stories behind my work.
+                </p>
+
+                <a href="#projects" class="work-primary-btn">
+                    Explore My Work
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
+                <div class="work-hero-meta">
+                    <span><i class="fa-solid fa-code"></i> Web Development</span>
+                    <span><i class="fa-solid fa-pen-nib"></i> Graphic Design</span>
+                    <span><i class="fa-solid fa-film"></i> Video Editing</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project collection -->
+        <section class="work-projects section-padding" id="projects">
+
+            <div class="work-container">
+
+                <div class="work-section-heading">
+                    <div class="work-section-label">
+                        <span></span>
+                        THE COLLECTION
+                        <span></span>
+                    </div>
+
+                    <h2>Things I've <span>Created</span></h2>
+
+                    <p>
+                        From functional websites to visual identities,
+                        every project represents a different creative challenge.
+                    </p>
+                </div>
+
+                <!-- Category filters -->
+                <div class="work-filters" role="group" aria-label="Filter projects">
+
+                    <button class="work-filter active" type="button" data-filter="all" aria-pressed="true">
+                        All Work
+                    </button>
+
+                    <button class="work-filter" type="button" data-filter="web" aria-pressed="false">
+                        Web Development
+                    </button>
+
+                    <!-- <button class="work-filter" type="button" data-filter="uiux" aria-pressed="false">
+                        UI/UX Design
+                    </button> -->
+
+                    <button class="work-filter" type="button" data-filter="graphic" aria-pressed="false">
+                        Graphic Design
+                    </button>
+
+                    <button class="work-filter" type="button" data-filter="video" aria-pressed="false">
+                        Video Editing
+                    </button>
+
+                </div>
+
+                <!-- Project cards -->
+                <div class="work-grid" id="workGrid">
+
+                    <!-- CreativeFlow CRM -->
+                    <article class="work-card work-card-featured" data-category="web" data-project="creativeflow">
+
+                        <a href="projects/creativeflow.html" class="work-card-image"
+                            aria-label="View CreativeFlow CRM project">
+
+                            <!-- Replace with your actual project screenshot -->
+                            <img src="assets/crm.png" alt="CreativeFlow CRM dashboard interface" loading="lazy">
+
+                            <!-- <span class="work-card-number">01</span> -->
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>FULL-STACK WEB APP</span>
+                                <span class="work-status">
+                                    <span></span> Featured
+                                </span>
+                            </div>
+
+                            <h3>CreativeFlow CRM</h3>
+
+                            <p>
+                                A creative agency management platform for
+                                handling clients, projects, tasks, invoices,
+                                staff, and notifications.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <a href="projects/creativeflow.html" class="work-card-link">
+                                Explore Case Study
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="work-card work-card-featured" data-category="graphic" data-project="bean-craft">
+                        <a href="https://www.behance.net/gallery/242033303/Bean-Craft-Coffee-Brand-Identity-Design"
+                            class="work-card-image" aria-label="View Bean Craft branding project on Behance"
+                            target="_blank" rel="noopener noreferrer">
+                            <img src="assets/beancraft.png" alt="Bean Craft coffee brand identity design"
+                                loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>COFFEE BRAND IDENTITY</span>
+
+                                <span class="work-status">
+                                    <span></span> Featured
+                                </span>
+                            </div>
+
+                            <h3>Bean Craft</h3>
+
+                            <p>
+                                A distinctive coffee brand identity combining thoughtful
+                                visual elements with a cohesive, memorable design.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>Brand Identity</span>
+                                <span>Logo Design</span>
+                                <span>Packaging</span>
+                                <span>Typography</span>
+                                <span>Graphic Design</span>
+                            </div>
+
+                            <a href="https://www.behance.net/gallery/242033303/Bean-Craft-Coffee-Brand-Identity-Design"
+                                class="work-card-link" target="_blank" rel="noopener noreferrer">
+                                View on Behance
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!--Mannumwater -->
+                    <article class="work-card work-card-featured" data-category="web" data-project="mannum-waters">
+                        <a href="https://mannumwaters.com.au/" class="work-card-image"
+                            aria-label="Visit Mannum Waters website" target="_blank" rel="noopener noreferrer">
+                            <!-- Replace with your website screenshot -->
+                            <img src="assets/mannum.png"
+                                alt="Mannum Waters waterfront property website designed with WordPress and Elementor"
+                                loading="lazy">
+
+                            <!-- <span class="work-card-number">01</span> -->
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>REAL ESTATE WEBSITE</span>
+
+                                <span class="work-status">
+                                    <span></span>
+                                    Live Website
+                                </span>
+                            </div>
+
+                            <h3>Mannum Waters</h3>
+
+                            <p>
+                                A responsive real-estate website showcasing waterfront properties
+                                and riverside living, built with WordPress and Elementor.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>WordPress</span>
+                                <span>Elementor</span>
+                                <span>Web Design</span>
+                                <span>Responsive Design</span>
+                                <span>UI/UX</span>
+                            </div>
+
+                            <a href="https://mannumwaters.com.au/" class="work-card-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Visit Live Website
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="work-card work-card-featured" data-category="graphic" data-project="inkera">
+                        <a href="https://www.behance.net/gallery/258259209/InkEra-Corporate-Branding-Stationery-Design?platform=direct"
+                            class="work-card-image" aria-label="View InkEra branding project on Behance" target="_blank"
+                            rel="noopener noreferrer">
+                            <img src="assets/inkera.png" alt="InkEra corporate branding and stationery design"
+                                loading="lazy">
+
+                            <!-- <span class="work-card-number">03</span> -->
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>BRAND IDENTITY & STATIONERY</span>
+
+                                <span class="work-status">
+                                    <span></span> Featured
+                                </span>
+                            </div>
+
+                            <h3>InkEra</h3>
+
+                            <p>
+                                A cohesive corporate branding and stationery design
+                                combining distinctive visual identity with clean,
+                                professional layouts.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>Brand Identity</span>
+                                <span>Logo Design</span>
+                                <span>Stationery</span>
+                                <span>Typography</span>
+                                <span>Graphic Design</span>
+                            </div>
+
+                            <a href="https://www.behance.net/gallery/258259209/InkEra-Corporate-Branding-Stationery-Design?platform=direct"
+                                class="work-card-link" target="_blank" rel="noopener noreferrer">
+                                View on Behance
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <!-- ngentech -->
+                    <article class="work-card work-card-featured" data-category="web" data-project="n-gen-tech">
+                        <a href="https://www.n-gentech.com/" class="work-card-image"
+                            aria-label="Visit n-Gen Tech website" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/ngentech.png" alt="n-Gen Tech company website" loading="lazy">
+
+                            <!-- <span class="work-card-number">02</span> -->
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>TECHNOLOGY WEBSITE</span>
+
+                                <span class="work-status">
+                                    <span></span> Live Website
+                                </span>
+                            </div>
+
+                            <h3>n-Gen Tech</h3>
+
+                            <p>
+                                A modern corporate website presenting technology solutions
+                                across Data, Cloud, IoT, AI/ML, and Automation.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>WordPress</span>
+                                <span>Elementor</span>
+                                <span>Web Design</span>
+                                <span>UI/UX</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <a href="https://www.n-gentech.com/" class="work-card-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Visit Live Website
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+
+                    <article class="work-card work-card-featured" data-category="video"
+                        data-project="motion-graphics-showreel">
+                        <a href="https://www.behance.net/gallery/259551965/Motion-Graphics-Video-Editing-Showreel-2026"
+                            class="work-card-image" aria-label="View Motion Graphics and Video Editing Showreel 2026"
+                            target="_blank" rel="noopener noreferrer">
+                            <img src="assets/ae showreel.png" alt="Motion graphics and video editing showreel 2026"
+                                loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>MOTION GRAPHICS & VIDEO EDITING</span>
+
+                                <span class="work-status">
+                                    <span></span> Showreel 2026
+                                </span>
+                            </div>
+
+                            <h3>Motion Graphics Showreel</h3>
+
+                            <p>
+                                A curated showreel showcasing motion graphics,
+                                visual storytelling, and video editing work.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>After Effects</span>
+                                <span>Motion Graphics</span>
+                                <span>Video Editing</span>
+                                <span>Visual Effects</span>
+                            </div>
+
+                            <a href="https://www.behance.net/gallery/259551965/Motion-Graphics-Video-Editing-Showreel-2026"
+                                class="work-card-link" target="_blank" rel="noopener noreferrer">
+                                Watch Showreel
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+
+
+
+                    <article class="work-card work-card-featured" data-category="graphic" data-project="nilum">
+                        <a href="https://www.behance.net/gallery/244574013/NILUM-Beauty-Brand-Identity"
+                            class="work-card-image" aria-label="View NILUM beauty brand identity on Behance"
+                            target="_blank" rel="noopener noreferrer">
+                            <img src="assets/nilum.png" alt="NILUM beauty brand identity design" loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>BEAUTY BRAND IDENTITY</span>
+
+                                <span class="work-status">
+                                    <span></span> Featured
+                                </span>
+                            </div>
+
+                            <h3>NILUM</h3>
+
+                            <p>
+                                A refined beauty brand identity combining minimal
+                                aesthetics, elegant typography, and a cohesive visual style.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>Brand Identity</span>
+                                <span>Logo Design</span>
+                                <span>Packaging</span>
+                                <span>Typography</span>
+                                <span>Graphic Design</span>
+                            </div>
+
+                            <a href="https://www.behance.net/gallery/244574013/NILUM-Beauty-Brand-Identity"
+                                class="work-card-link" target="_blank" rel="noopener noreferrer">
+                                View on Behance
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="work-card work-card-featured" data-category="web" data-project="flappy-bird">
+                        <a href="https://mayank131029-del.github.io/Flappy-Bird/" class="work-card-image"
+                            aria-label="Play Flappy Bird game" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/flappy bird.png"
+                                alt="Flappy Bird browser game developed with HTML, CSS and JavaScript" loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>BROWSER GAME</span>
+
+                                <span class="work-status">
+                                    <span></span> Live Project
+                                </span>
+                            </div>
+
+                            <h3>Flappy Bird</h3>
+
+                            <p>
+                                A browser-based arcade game featuring obstacle avoidance,
+                                responsive controls, and score tracking.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Game Development</span>
+                            </div>
+
+                            <a href="https://mayank131029-del.github.io/Flappy-Bird/" class="work-card-link"
+                                target="_blank" rel="noopener noreferrer">
+                                Play Game
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+
+
+
+
+                    <article class="work-card work-card-featured" data-category="graphic"
+                        data-project="graphic-design-portfolio">
+                        <a href="https://www.behance.net/gallery/259262703/Graphic-Design-Portfolio-Branding-Creative-Design"
+                            class="work-card-image" aria-label="View graphic design portfolio on Behance"
+                            target="_blank" rel="noopener noreferrer">
+                            <img src="assets/portfolio.png"
+                                alt="Graphic design portfolio showcasing branding and creative design" loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>GRAPHIC DESIGN & BRANDING</span>
+
+                                <span class="work-status">
+                                    <span></span> Portfolio
+                                </span>
+                            </div>
+
+                            <h3>Graphic Design Portfolio</h3>
+
+                            <p>
+                                A collection of branding, visual identities, and creative
+                                design projects showcasing visual storytelling and design skills.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>Graphic Design</span>
+                                <span>Branding</span>
+                                <span>Visual Identity</span>
+                                <span>CorelDraw</span>
+                                <span>Photoshop</span>
+                            </div>
+
+                            <a href="https://www.behance.net/gallery/259262703/Graphic-Design-Portfolio-Branding-Creative-Design"
+                                class="work-card-link" target="_blank" rel="noopener noreferrer">
+                                View on Behance
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="work-card work-card-featured" data-category="web" data-project="sustainable-future">
+                        <a href="https://mayank131029-del.github.io/AOTM-sep/index.html" class="work-card-image"
+                            aria-label="View Sustainable Future website" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/greengrid.png" alt="Powering a Sustainable Future website hero section"
+                                loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>SUSTAINABLE ENERGY WEBSITE</span>
+
+                                <span class="work-status">
+                                    <span></span> Live Project
+                                </span>
+                            </div>
+
+                            <h3>GreenGrid</h3>
+
+                            <p>
+                                A modern sustainability website promoting clean energy,
+                                environmental awareness, and a greener future.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>UI/UX Design</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <a href="https://mayank131029-del.github.io/AOTM-sep/index.html" class="work-card-link"
+                                target="_blank" rel="noopener noreferrer">
+                                View Live Project
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="work-card work-card-featured" data-category="graphic" data-project="blue-lagoon">
+                        <a href="https://www.behance.net/gallery/237314655/Blue-Lagoon-Marine-Import-Export-Dockyard-Branding"
+                            class="work-card-image" aria-label="View Blue Lagoon branding project on Behance"
+                            target="_blank" rel="noopener noreferrer">
+                            <img src="assets/bluelagoon.png" alt="Blue Lagoon marine import export dockyard branding"
+                                loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>MARINE BRANDING & IDENTITY</span>
+
+                                <span class="work-status">
+                                    <span></span> Featured
+                                </span>
+                            </div>
+
+                            <h3>Blue Lagoon</h3>
+
+                            <p>
+                                A professional brand identity for a marine import-export
+                                and dockyard business, designed to establish a cohesive
+                                and recognizable visual presence.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>Brand Identity</span>
+                                <span>Logo Design</span>
+                                <span>Stationery</span>
+                                <span>Visual Identity</span>
+                                <span>Graphic Design</span>
+                            </div>
+
+                            <a href="https://www.behance.net/gallery/237314655/Blue-Lagoon-Marine-Import-Export-Dockyard-Branding"
+                                class="work-card-link" target="_blank" rel="noopener noreferrer">
+                                View on Behance
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+
+                    <article class="work-card work-card-featured" data-category="web" data-project="funkoosh">
+                        <a href="https://funkoosh.digimilestone.com/" class="work-card-image"
+                            aria-label="Visit Funkoosh website" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/funkoosh.png" alt="Funkoosh website design" loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>BRAND WEBSITE</span>
+
+                                <span class="work-status">
+                                    <span></span> Live Website
+                                </span>
+                            </div>
+
+                            <h3>Funkoosh</h3>
+
+                            <p>
+                                A vibrant brand website designed to showcase products
+                                through an engaging visual experience and intuitive navigation.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>WordPress</span>
+                                <span>Elementor</span>
+                                <span>Responsive Design</span>
+                                <span>Web Development</span>
+                            </div>
+
+                            <a href="https://funkoosh.digimilestone.com/" class="work-card-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Visit Live Website
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+
+
+
+
+                    <article class="work-card work-card-featured" data-category="web" data-project="dantaa-dental">
+                        <a href="https://dantaadental.com/" class="work-card-image"
+                            aria-label="Visit Dantaa Dental website" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/danta.png" alt="Dantaa Dental website design" loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>DENTAL CARE WEBSITE</span>
+
+                                <span class="work-status">
+                                    <span></span> Live Website
+                                </span>
+                            </div>
+
+                            <h3>Dantaa Dental</h3>
+
+                            <p>
+                                A professional dental website presenting dental services
+                                through a clean, user-friendly, and responsive interface.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>WordPress</span>
+                                <span>Elementor</span>
+                                <span>Web Design</span>
+                                <span>UI/UX</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <a href="https://dantaadental.com/" class="work-card-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Visit Live Website
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    
+                    <article class="work-card work-card-featured" data-category="web" data-project="dantaa-dental">
+                        <a href="https://dantaadental.com/" class="work-card-image"
+                            aria-label="Visit Dantaa Dental website" target="_blank" rel="noopener noreferrer">
+                            <img src="assets/danta.png" alt="Dantaa Dental website design" loading="lazy">
+
+                            <span class="work-card-open">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </span>
+                        </a>
+
+                        <div class="work-card-content">
+                            <div class="work-card-meta">
+                                <span>DENTAL CARE WEBSITE</span>
+
+                                <span class="work-status">
+                                    <span></span> Live Website
+                                </span>
+                            </div>
+
+                            <h3>Dantaa Dental</h3>
+
+                            <p>
+                                A professional dental website presenting dental services
+                                through a clean, user-friendly, and responsive interface.
+                            </p>
+
+                            <div class="work-tags">
+                                <span>WordPress</span>
+                                <span>Elementor</span>
+                                <span>Web Design</span>
+                                <span>UI/UX</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <a href="https://dantaadental.com/" class="work-card-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Visit Live Website
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+
+
+                </div>
+
+                <!-- Empty filter state -->
+                <p class="work-empty" id="workEmpty" hidden>
+                    No projects are available in this category yet.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Process section -->
+        <section class="work-process section-padding">
+            <div class="work-container">
+
+                <div class="work-section-heading">
+                    <div class="work-section-label">
+                        <span></span>
+                        HOW I WORK
+                        <span></span>
+                    </div>
+
+                    <h2>From Idea to <span>Execution</span></h2>
+
+                    <p>
+                        My approach combines thoughtful design,
+                        practical development, and continuous refinement.
+                    </p>
+                </div>
+
+                <div class="work-process-grid">
+
+                    <article class="work-process-card">
+                        <span class="work-process-number">01</span>
+                        <div class="work-process-icon">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3>Understand</h3>
+                        <p>
+                            Define the problem, audience, goals, and
+                            requirements before starting.
+                        </p>
+                    </article>
+
+                    <article class="work-process-card">
+                        <span class="work-process-number">02</span>
+                        <div class="work-process-icon">
+                            <i class="fa-solid fa-pen-ruler"></i>
+                        </div>
+                        <h3>Design</h3>
+                        <p>
+                            Explore layouts, visual directions, and
+                            interactions that support the goal.
+                        </p>
+                    </article>
+
+                    <article class="work-process-card">
+                        <span class="work-process-number">03</span>
+                        <div class="work-process-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Build</h3>
+                        <p>
+                            Turn concepts into functional websites
+                            or polished creative assets.
+                        </p>
+                    </article>
+
+                    <article class="work-process-card">
+                        <span class="work-process-number">04</span>
+                        <div class="work-process-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3>Refine</h3>
+                        <p>
+                            Test, improve, and polish the result
+                            across different screens and use cases.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="CTA dark-background">
+        <div class="CTA-container">
+            <div class="section-miniheading">
+                <span></span>
+                <h1>Get in Touch</h1>
+                <span></span>
+            </div>
+            <h2 class="section-heading-content CTA-heading-content">Lets Build Something <div>Amazing Together</div>
+            </h2>
+            <p class="section-subheading">Selected projects showcasing my skills in web development, graphic design, and
+                video editing.</p>
+            <div class="view-more-btn">
+                <a href="contact.html" class="hero-button-work">Let's Talk<span><i class="fa-solid fa-arrow-down"></i></span></a>
+            </div>
+
+        </div>
+    </section>
+
+
+    </main>
+
+    <!-- js for header & footer -->
+    <script src="script/header&footer.js"></script>
+
+    <!-- js for index.html -->
+    <script src="script/script.js"></script>
+
 </body>
 <footer></footer>
-
-
-
-<!-- js for header & footer -->
-<script src="script/header&footer.js"></script>
-
-<!-- js for index.html -->
-<script src="script/script.js"></script>
-
 <script>
 
     $("header").load("header.html", function () {
         setActiveNav();
+        scrollednav()
     });
 
     $("footer").load("footer.html");
-    
+
 </script>
 
 </html>

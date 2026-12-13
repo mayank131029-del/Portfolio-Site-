@@ -714,7 +714,7 @@
     right: 0;
 }
 
-.planet-jquery {
+.planet-wordpress {
     --planet-color: #38BDF8;
 
     bottom: 10%;
@@ -767,6 +767,12 @@
 
     bottom: 28%;
     right: 60%;
+}
+.planet-node {
+    --planet-color: #8CC84B;
+
+    top: 36%;
+    right: 25%;
 }
 
 

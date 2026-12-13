@@ -7,6 +7,7 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/variables.css">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
         integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -22,7 +23,149 @@
 <header></header>
 
 <body>
-i am contact
+    <main class="contact-page">
+
+        <!-- Hero -->
+        <section class="contact-hero">
+            <span class="contact-eyebrow">
+                <span class="eyebrow-dot"></span>
+                GET IN TOUCH
+            </span>
+
+            <h1>Let's Create<br><span>Something Great.</span></h1>
+
+            <p>
+                Have a project in mind or an opportunity to discuss?
+                Tell me about it, and let's explore how we can work together.
+            </p>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="contact-section">
+
+            <div class="contact-info">
+                <span class="section-label">CONTACT DETAILS</span>
+                <h2>Let's talk about your next project.</h2>
+
+                <p class="contact-description">
+                    Whether you need a website, a visual identity, or
+                    engaging video content, I'm available to discuss
+                    your requirements.
+                </p>
+
+                <div class="contact-details">
+
+                    <a href="mailto:mayankgraphix@gmail.com" class="contact-detail">
+                        <span class="contact-icon">
+                            <i class="fa-regular fa-envelope"></i>
+                        </span>
+                        <span>
+                            <small>Email me</small>
+                            <strong>mayankgraphix@gmail.com</strong>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square detail-arrow"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/mayank-kumar-264549388/" class="contact-detail" target="_blank"
+                        rel="noopener noreferrer">
+                        <span class="contact-icon">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </span>
+                        <span>
+                            <small>Connect professionally</small>
+                            <strong>LinkedIn</strong>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square detail-arrow"></i>
+                    </a>
+
+                    <a href="https://www.behance.net/digital_artx" class="contact-detail" target="_blank" rel="noopener noreferrer">
+                        <span class="contact-icon">
+                            <i class="fa-brands fa-behance"></i>
+                        </span>
+                        <span>
+                            <small>Explore my creative work</small>
+                            <strong>Behance</strong>
+                        </span>
+                        <i class="fa-solid fa-arrow-up-right-from-square detail-arrow"></i>
+                    </a>
+
+                </div>
+
+                <div class="contact-availability">
+                    <span class="availability-dot"></span>
+                    <span>Open to freelance projects and opportunities</span>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-box">
+                <div class="form-heading">
+                    <h2>Send a message</h2>
+                    <p>Fill in the details below to get started.</p>
+                </div>
+
+                <form id="contact-form">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Enter your name" autocomplete="name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email address</label>
+                            <input type="email" id="contact-email" name="email" placeholder="Enter your mail"
+                                autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-service">What do you need?</label>
+                        <select id="contact-service" name="service" required>
+                            <option value="" disabled selected>Select a service</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="Graphic Design">Graphic Design</option>
+                            <option value="Video Editing">Video Editing</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                            <option value="Other">Other / Collaboration</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-budget">Estimated budget (optional)</label>
+                        <select id="contact-budget" name="budget">
+                            <option value="" selected>Select a budget range</option>
+                            <option value="Under ₹5,000">Under ₹5,000</option>
+                            <option value="₹5,000–₹15,000">₹5,000–₹15,000</option>
+                            <option value="₹15,000–₹30,000">₹15,000–₹30,000</option>
+                            <option value="₹30,000+">₹30,000+</option>
+                            <option value="Not decided">Not decided yet</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Tell me about your project</label>
+                        <textarea id="contact-message" name="message" rows="5"
+                            placeholder="Briefly describe your idea, goals, or requirements..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-submit">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p class="form-note">
+                        Your information will be used to respond to your inquiry.
+                    </p>
+
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+        </section>
+    </main>
 </body>
 <footer></footer>
 
@@ -38,10 +181,11 @@ i am contact
 
     $("header").load("header.html", function () {
         setActiveNav();
+        scrollednav()
     });
 
     $("footer").load("footer.html");
-    
+
 </script>
 
 </html>
